@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AVL Tree Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>AVL Tree Visualizer</h1>
+    <div id="controls">
+        <input type="number" id="valueInput" placeholder="Enter number">
+        <button onclick="insertNode()">Insert</button>
+        <button onclick="deleteNode()">Delete</button>
+         <button onclick="rotateLeft()">Rotate Left</button>
+    <button onclick="rotateRight()">Rotate Right</button>
+    </div>
+     <div id="mainContainer">
+        <div id="canvasContainer">
+            <canvas id="treeCanvas" width="1200" height="800"></canvas>
+        </div>
+        <div id="logPanel">
+            <h3>Log & Status</h3>
+            <div id="balanceStatus">Balance Status: Checking…</div>
+            <hr>
+            <div id="logContent"></div>
+        </div>
+    </div>
+    <script src="avl.js"></script>
+</body>
+</html>
